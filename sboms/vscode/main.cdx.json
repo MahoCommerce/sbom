@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:a02bb63b-2fc2-4ce9-85e2-edb7c2e35ff8",
+  "serialNumber": "urn:uuid:bed7b271-9043-4e77-9439-44e909b90ddc",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-29T11:14:00Z",
+    "timestamp": "2026-11-30T12:38:46Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "66d1cb4f9ce9fb43",
+      "bom-ref": "77f4d742b8b2bbde",
       "type": "file",
       "name": "vscode",
       "version": "main",
@@ -31,6 +31,79 @@
     }
   },
   "components": [
+    {
+      "bom-ref": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0?package-id=a39aab703f09f16b",
+      "type": "library",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "version": "1.1.0",
+      "licenses": [
+        {
+          "license": {
+            "id": "BlueOak-1.0.0"
+          }
+        }
+      ],
+      "cpe": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob-match:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0",
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "javascript-lock-cataloger"
+        },
+        {
+          "name": "syft:package:language",
+          "value": "javascript"
+        },
+        {
+          "name": "syft:package:type",
+          "value": "npm"
+        },
+        {
+          "name": "syft:package:metadataType",
+          "value": "javascript-npm-package-lock-entry"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob-match:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob_match:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob_match:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive-glob:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive_glob:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive:\\@isaacs\\/nonrecursive-glob-match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:cpe23",
+          "value": "cpe:2.3:a:\\@isaacs\\/nonrecursive:\\@isaacs\\/nonrecursive_glob_match:1.1.0:*:*:*:*:*:*:*"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "/package-lock.json"
+        }
+      ]
+    },
     {
       "bom-ref": "pkg:github/actions/checkout@v7.0.1?package-id=24e61621b123a71e",
       "type": "library",
@@ -279,10 +352,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/brace-expansion@5.0.12?package-id=6f581d903fa6a43a",
+      "bom-ref": "pkg:npm/brace-expansion@5.1.2?package-id=098acdae70c8a3bb",
       "type": "library",
       "name": "brace-expansion",
-      "version": "5.0.12",
+      "version": "5.1.2",
       "licenses": [
         {
           "license": {
@@ -290,8 +363,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:juliangruber:brace-expansion:5.0.12:*:*:*:*:node.js:*:*",
-      "purl": "pkg:npm/brace-expansion@5.0.12",
+      "cpe": "cpe:2.3:a:juliangruber:brace-expansion:5.1.2:*:*:*:*:node.js:*:*",
+      "purl": "pkg:npm/brace-expansion@5.1.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -316,10 +389,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/maho@0.11.1?package-id=bae91690a5b95d3e",
+      "bom-ref": "pkg:npm/maho@0.11.3?package-id=674535f56172e639",
       "type": "library",
       "name": "maho",
-      "version": "0.11.1",
+      "version": "0.11.3",
       "licenses": [
         {
           "license": {
@@ -327,8 +400,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:maho:maho:0.11.1:*:*:*:*:*:*:*",
-      "purl": "pkg:npm/maho@0.11.1",
+      "cpe": "cpe:2.3:a:maho:maho:0.11.3:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/maho@0.11.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -353,10 +426,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/minimatch@10.2.6?package-id=5107f04f450e2843",
+      "bom-ref": "pkg:npm/minimatch@11.0.9?package-id=be9b6152353fb7dd",
       "type": "library",
       "name": "minimatch",
-      "version": "10.2.6",
+      "version": "11.0.9",
       "licenses": [
         {
           "license": {
@@ -364,8 +437,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:minimatch_project:minimatch:10.2.6:*:*:*:*:node.js:*:*",
-      "purl": "pkg:npm/minimatch@10.2.6",
+      "cpe": "cpe:2.3:a:minimatch_project:minimatch:11.0.9:*:*:*:*:node.js:*:*",
+      "purl": "pkg:npm/minimatch@11.0.9",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -427,10 +500,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/vscode-jsonrpc@9.0.3?package-id=0c21dbed646bcd41",
+      "bom-ref": "pkg:npm/vscode-jsonrpc@10.0.2?package-id=f22a445b507f0a48",
       "type": "library",
       "name": "vscode-jsonrpc",
-      "version": "9.0.3",
+      "version": "10.0.2",
       "licenses": [
         {
           "license": {
@@ -438,8 +511,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:vscode-jsonrpc:vscode-jsonrpc:9.0.3:*:*:*:*:*:*:*",
-      "purl": "pkg:npm/vscode-jsonrpc@9.0.3",
+      "cpe": "cpe:2.3:a:vscode-jsonrpc:vscode-jsonrpc:10.0.2:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/vscode-jsonrpc@10.0.2",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -459,23 +532,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-jsonrpc:vscode_jsonrpc:9.0.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-jsonrpc:vscode_jsonrpc:10.0.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_jsonrpc:vscode-jsonrpc:9.0.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_jsonrpc:vscode-jsonrpc:10.0.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_jsonrpc:vscode_jsonrpc:9.0.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_jsonrpc:vscode_jsonrpc:10.0.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode-jsonrpc:9.0.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode-jsonrpc:10.0.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode_jsonrpc:9.0.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode_jsonrpc:10.0.2:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -484,10 +557,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/vscode-languageclient@10.1.2?package-id=cb29d5541ba20205",
+      "bom-ref": "pkg:npm/vscode-languageclient@12.0.0?package-id=dbf6582ecb9e9429",
       "type": "library",
       "name": "vscode-languageclient",
-      "version": "10.1.2",
+      "version": "12.0.0",
       "licenses": [
         {
           "license": {
@@ -495,8 +568,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:vscode-languageclient:vscode-languageclient:10.1.2:*:*:*:*:*:*:*",
-      "purl": "pkg:npm/vscode-languageclient@10.1.2",
+      "cpe": "cpe:2.3:a:vscode-languageclient:vscode-languageclient:12.0.0:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/vscode-languageclient@12.0.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -516,23 +589,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageclient:vscode_languageclient:10.1.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageclient:vscode_languageclient:12.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageclient:vscode-languageclient:10.1.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageclient:vscode-languageclient:12.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageclient:vscode_languageclient:10.1.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageclient:vscode_languageclient:12.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode-languageclient:10.1.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode-languageclient:12.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode_languageclient:10.1.2:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode_languageclient:12.0.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -541,10 +614,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/vscode-languageserver-protocol@3.18.4?package-id=2936f2347b855d63",
+      "bom-ref": "pkg:npm/vscode-languageserver-protocol@3.18.7?package-id=0483acd48729c4ec",
       "type": "library",
       "name": "vscode-languageserver-protocol",
-      "version": "3.18.4",
+      "version": "3.18.7",
       "licenses": [
         {
           "license": {
@@ -552,8 +625,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:vscode-languageserver-protocol:vscode-languageserver-protocol:3.18.4:*:*:*:*:*:*:*",
-      "purl": "pkg:npm/vscode-languageserver-protocol@3.18.4",
+      "cpe": "cpe:2.3:a:vscode-languageserver-protocol:vscode-languageserver-protocol:3.18.7:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/vscode-languageserver-protocol@3.18.7",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -573,39 +646,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver-protocol:vscode_languageserver_protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver-protocol:vscode_languageserver_protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver_protocol:vscode-languageserver-protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver_protocol:vscode-languageserver-protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver_protocol:vscode_languageserver_protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver_protocol:vscode_languageserver_protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver:vscode-languageserver-protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver:vscode-languageserver-protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver:vscode_languageserver_protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver:vscode_languageserver_protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver:vscode-languageserver-protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver:vscode-languageserver-protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver:vscode_languageserver_protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver:vscode_languageserver_protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode-languageserver-protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode-languageserver-protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode_languageserver_protocol:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode_languageserver_protocol:3.18.7:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -614,10 +687,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/vscode-languageserver-textdocument@1.0.15?package-id=d2575db49208fc8e",
+      "bom-ref": "pkg:npm/vscode-languageserver-textdocument@1.0.16?package-id=6e59a87a5e58536c",
       "type": "library",
       "name": "vscode-languageserver-textdocument",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "licenses": [
         {
           "license": {
@@ -625,8 +698,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:vscode-languageserver-textdocument:vscode-languageserver-textdocument:1.0.15:*:*:*:*:*:*:*",
-      "purl": "pkg:npm/vscode-languageserver-textdocument@1.0.15",
+      "cpe": "cpe:2.3:a:vscode-languageserver-textdocument:vscode-languageserver-textdocument:1.0.16:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/vscode-languageserver-textdocument@1.0.16",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -646,39 +719,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver-textdocument:vscode_languageserver_textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver-textdocument:vscode_languageserver_textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver_textdocument:vscode-languageserver-textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver_textdocument:vscode-languageserver-textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver_textdocument:vscode_languageserver_textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver_textdocument:vscode_languageserver_textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver:vscode-languageserver-textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver:vscode-languageserver-textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver:vscode_languageserver_textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver:vscode_languageserver_textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver:vscode-languageserver-textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver:vscode-languageserver-textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver:vscode_languageserver_textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver:vscode_languageserver_textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode-languageserver-textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode-languageserver-textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode_languageserver_textdocument:1.0.15:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode_languageserver_textdocument:1.0.16:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -687,10 +760,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:npm/vscode-languageserver-types@3.18.4?package-id=f90d4b34679269d8",
+      "bom-ref": "pkg:npm/vscode-languageserver-types@3.18.6?package-id=806ef95273db60d3",
       "type": "library",
       "name": "vscode-languageserver-types",
-      "version": "3.18.4",
+      "version": "3.18.6",
       "licenses": [
         {
           "license": {
@@ -698,8 +771,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:vscode-languageserver-types:vscode-languageserver-types:3.18.4:*:*:*:*:*:*:*",
-      "purl": "pkg:npm/vscode-languageserver-types@3.18.4",
+      "cpe": "cpe:2.3:a:vscode-languageserver-types:vscode-languageserver-types:3.18.6:*:*:*:*:*:*:*",
+      "purl": "pkg:npm/vscode-languageserver-types@3.18.6",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -719,39 +792,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver-types:vscode_languageserver_types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver-types:vscode_languageserver_types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver_types:vscode-languageserver-types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver_types:vscode-languageserver-types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver_types:vscode_languageserver_types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver_types:vscode_languageserver_types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver:vscode-languageserver-types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver:vscode-languageserver-types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode-languageserver:vscode_languageserver_types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode-languageserver:vscode_languageserver_types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver:vscode-languageserver-types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver:vscode-languageserver-types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode_languageserver:vscode_languageserver_types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode_languageserver:vscode_languageserver_types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode-languageserver-types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode-languageserver-types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:vscode:vscode_languageserver_types:3.18.4:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:vscode:vscode_languageserver_types:3.18.6:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -762,7 +835,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/vscode-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -777,7 +850,7 @@
     {
       "bom-ref": "7561d461b00ff11d",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/vscode-default/.github/workflows/ci.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/.github/workflows/ci.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -792,7 +865,7 @@
     {
       "bom-ref": "cc210d8a1a5f5704",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/vscode-default/.github/workflows/release.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/.github/workflows/release.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -807,52 +880,53 @@
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/vscode-default/package-lock.json",
+      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "bffbaac518a9db59fd4a30285dfc2db3116ff845"
+          "content": "546f79dd1d9c0997bca47a1c961ed98ab4296202"
         },
         {
           "alg": "SHA-256",
-          "content": "0f4dec1937968f6744ecbba9007cbb2d130035622d6136f79ed7369d6b109343"
+          "content": "c7e301dbf6271310c1b1e3509350eddad805e8ea607135697b3abb31116f9b49"
         }
       ]
     }
   ],
   "dependencies": [
     {
-      "ref": "pkg:npm/brace-expansion@5.0.12?package-id=6f581d903fa6a43a",
+      "ref": "pkg:npm/brace-expansion@5.1.2?package-id=098acdae70c8a3bb",
       "dependsOn": [
         "pkg:npm/balanced-match@4.0.4?package-id=702d5c544613a42c"
       ]
     },
     {
-      "ref": "pkg:npm/maho@0.11.1?package-id=bae91690a5b95d3e",
+      "ref": "pkg:npm/maho@0.11.3?package-id=674535f56172e639",
       "dependsOn": [
-        "pkg:npm/vscode-languageclient@10.1.2?package-id=cb29d5541ba20205"
+        "pkg:npm/vscode-languageclient@12.0.0?package-id=dbf6582ecb9e9429"
       ]
     },
     {
-      "ref": "pkg:npm/minimatch@10.2.6?package-id=5107f04f450e2843",
+      "ref": "pkg:npm/minimatch@11.0.9?package-id=be9b6152353fb7dd",
       "dependsOn": [
-        "pkg:npm/brace-expansion@5.0.12?package-id=6f581d903fa6a43a"
+        "pkg:npm/%40isaacs/nonrecursive-glob-match@1.1.0?package-id=a39aab703f09f16b",
+        "pkg:npm/brace-expansion@5.1.2?package-id=098acdae70c8a3bb"
       ]
     },
     {
-      "ref": "pkg:npm/vscode-languageclient@10.1.2?package-id=cb29d5541ba20205",
+      "ref": "pkg:npm/vscode-languageclient@12.0.0?package-id=dbf6582ecb9e9429",
       "dependsOn": [
-        "pkg:npm/minimatch@10.2.6?package-id=5107f04f450e2843",
+        "pkg:npm/minimatch@11.0.9?package-id=be9b6152353fb7dd",
         "pkg:npm/semver@7.8.5?package-id=5608119288d9a2b6",
-        "pkg:npm/vscode-languageserver-protocol@3.18.4?package-id=2936f2347b855d63",
-        "pkg:npm/vscode-languageserver-textdocument@1.0.15?package-id=d2575db49208fc8e"
+        "pkg:npm/vscode-languageserver-protocol@3.18.7?package-id=0483acd48729c4ec",
+        "pkg:npm/vscode-languageserver-textdocument@1.0.16?package-id=6e59a87a5e58536c"
       ]
     },
     {
-      "ref": "pkg:npm/vscode-languageserver-protocol@3.18.4?package-id=2936f2347b855d63",
+      "ref": "pkg:npm/vscode-languageserver-protocol@3.18.7?package-id=0483acd48729c4ec",
       "dependsOn": [
-        "pkg:npm/vscode-jsonrpc@9.0.3?package-id=0c21dbed646bcd41",
-        "pkg:npm/vscode-languageserver-types@3.18.4?package-id=f90d4b34679269d8"
+        "pkg:npm/vscode-jsonrpc@10.0.2?package-id=f22a445b507f0a48",
+        "pkg:npm/vscode-languageserver-types@3.18.6?package-id=806ef95273db60d3"
       ]
     }
   ]

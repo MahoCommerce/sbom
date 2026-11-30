@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:859b756d-28bf-458a-af6b-41942e30cd5c",
+  "serialNumber": "urn:uuid:8de7a1b5-28ed-49a0-9366-e65910c26069",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-29T11:13:46Z",
+    "timestamp": "2026-11-30T12:38:24Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "01f49989c25ca464",
+      "bom-ref": "14535ab9aed2c617",
       "type": "file",
       "name": "module-mollie",
       "version": "main",
@@ -398,7 +398,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -413,7 +413,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -428,7 +428,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -443,7 +443,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -458,7 +458,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -473,7 +473,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -488,7 +488,7 @@
     {
       "bom-ref": "5681d4ed4a932be8",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/module-mollie-default/.github/workflows/syntax-xml.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/module-mollie-default/.github/workflows/syntax-xml.yml",
       "hashes": [
         {
           "alg": "SHA-1",

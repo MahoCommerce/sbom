@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:3d19480d-e4bf-413e-99e9-6f69eea62a06",
+  "serialNumber": "urn:uuid:f39fdb3b-634e-4836-ad52-5a830cd77ce0",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-29T11:13:11Z",
+    "timestamp": "2026-11-30T12:37:34Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "01192abc06820788",
+      "bom-ref": "df04b7e7187e521d",
       "type": "file",
       "name": "infrastructure",
       "version": "main",
@@ -460,12 +460,12 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/anchore/sbom-action@v0.24.3?package-id=d6a727113204211a#download-syft",
+      "bom-ref": "pkg:github/anchore/sbom-action@v0.24.4?package-id=d29e36e3f7786ddd#download-syft",
       "type": "library",
       "name": "anchore/sbom-action/download-syft",
-      "version": "v0.24.3",
-      "cpe": "cpe:2.3:a:anchore\\/sbom-action\\/download-syft:anchore\\/sbom-action\\/download-syft:v0.24.3:*:*:*:*:*:*:*",
-      "purl": "pkg:github/anchore/sbom-action@v0.24.3#download-syft",
+      "version": "v0.24.4",
+      "cpe": "cpe:2.3:a:anchore\\/sbom-action\\/download-syft:anchore\\/sbom-action\\/download-syft:v0.24.4:*:*:*:*:*:*:*",
+      "purl": "pkg:github/anchore/sbom-action@v0.24.4#download-syft",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -481,39 +481,39 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom-action\\/download-syft:anchore\\/sbom_action\\/download_syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom-action\\/download-syft:anchore\\/sbom_action\\/download_syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download_syft:anchore\\/sbom-action\\/download-syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download_syft:anchore\\/sbom-action\\/download-syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download_syft:anchore\\/sbom_action\\/download_syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download_syft:anchore\\/sbom_action\\/download_syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom-action\\/download:anchore\\/sbom-action\\/download-syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom-action\\/download:anchore\\/sbom-action\\/download-syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom-action\\/download:anchore\\/sbom_action\\/download_syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom-action\\/download:anchore\\/sbom_action\\/download_syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download:anchore\\/sbom-action\\/download-syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download:anchore\\/sbom-action\\/download-syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download:anchore\\/sbom_action\\/download_syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom_action\\/download:anchore\\/sbom_action\\/download_syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom:anchore\\/sbom-action\\/download-syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom:anchore\\/sbom-action\\/download-syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:anchore\\/sbom:anchore\\/sbom_action\\/download_syft:v0.24.3:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:anchore\\/sbom:anchore\\/sbom_action\\/download_syft:v0.24.4:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -652,10 +652,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/composer/composer@2.11.2?package-id=5644d6d84b9e5989",
+      "bom-ref": "pkg:composer/composer/composer@2.11.3?package-id=c8c7cff2e0dafc69",
       "type": "library",
       "name": "composer/composer",
-      "version": "2.11.2",
+      "version": "2.11.3",
       "licenses": [
         {
           "license": {
@@ -663,8 +663,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:composer\\/composer:composer\\/composer:2.11.2:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/composer/composer@2.11.2",
+      "cpe": "cpe:2.3:a:composer\\/composer:composer\\/composer:2.11.3:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/composer/composer@2.11.3",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -877,10 +877,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/composer/xdebug-handler@3.0.5?package-id=fd3b6bf1a85c7fad",
+      "bom-ref": "pkg:composer/composer/xdebug-handler@3.1.0?package-id=70f5ebcd7bcaa598",
       "type": "library",
       "name": "composer/xdebug-handler",
-      "version": "3.0.5",
+      "version": "3.1.0",
       "licenses": [
         {
           "license": {
@@ -888,8 +888,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:composer\\/xdebug-handler:composer\\/xdebug-handler:3.0.5:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/composer/xdebug-handler@3.0.5",
+      "cpe": "cpe:2.3:a:composer\\/xdebug-handler:composer\\/xdebug-handler:3.1.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/composer/xdebug-handler@3.1.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -909,23 +909,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:composer\\/xdebug-handler:composer\\/xdebug_handler:3.0.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:composer\\/xdebug-handler:composer\\/xdebug_handler:3.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:composer\\/xdebug_handler:composer\\/xdebug-handler:3.0.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:composer\\/xdebug_handler:composer\\/xdebug-handler:3.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:composer\\/xdebug_handler:composer\\/xdebug_handler:3.0.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:composer\\/xdebug_handler:composer\\/xdebug_handler:3.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:composer\\/xdebug:composer\\/xdebug-handler:3.0.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:composer\\/xdebug:composer\\/xdebug-handler:3.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:composer\\/xdebug:composer\\/xdebug_handler:3.0.5:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:composer\\/xdebug:composer\\/xdebug_handler:3.1.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -934,10 +934,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/justinrainbow/json-schema@6.14.0?package-id=3bda6797a8e973f0",
+      "bom-ref": "pkg:composer/justinrainbow/json-schema@6.16.0?package-id=4343f5a5c83ef58e",
       "type": "library",
       "name": "justinrainbow/json-schema",
-      "version": "6.14.0",
+      "version": "6.16.0",
       "licenses": [
         {
           "license": {
@@ -945,8 +945,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:justinrainbow\\/json-schema:justinrainbow\\/json-schema:6.14.0:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/justinrainbow/json-schema@6.14.0",
+      "cpe": "cpe:2.3:a:justinrainbow\\/json-schema:justinrainbow\\/json-schema:6.16.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/justinrainbow/json-schema@6.16.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -966,23 +966,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:justinrainbow\\/json-schema:justinrainbow\\/json_schema:6.14.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:justinrainbow\\/json-schema:justinrainbow\\/json_schema:6.16.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:justinrainbow\\/json_schema:justinrainbow\\/json-schema:6.14.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:justinrainbow\\/json_schema:justinrainbow\\/json-schema:6.16.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:justinrainbow\\/json_schema:justinrainbow\\/json_schema:6.14.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:justinrainbow\\/json_schema:justinrainbow\\/json_schema:6.16.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:justinrainbow\\/json:justinrainbow\\/json-schema:6.14.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:justinrainbow\\/json:justinrainbow\\/json-schema:6.16.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:justinrainbow\\/json:justinrainbow\\/json_schema:6.14.0:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:justinrainbow\\/json:justinrainbow\\/json_schema:6.16.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -1464,10 +1464,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/console@v8.1.11?package-id=ca6b2c0db7c5da0b",
+      "bom-ref": "pkg:composer/symfony/console@v8.2.0?package-id=a3d627210f5dc37d",
       "type": "library",
       "name": "symfony/console",
-      "version": "v8.1.11",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -1475,8 +1475,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/console:symfony\\/console:v8.1.11:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/console@v8.1.11",
+      "cpe": "cpe:2.3:a:symfony\\/console:symfony\\/console:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/console@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1558,10 +1558,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/filesystem@v8.1.11?package-id=da835f3cf6cce940",
+      "bom-ref": "pkg:composer/symfony/filesystem@v8.2.0?package-id=0d6f0c964423e6ce",
       "type": "library",
       "name": "symfony/filesystem",
-      "version": "v8.1.11",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -1569,8 +1569,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/filesystem:symfony\\/filesystem:v8.1.11:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/filesystem@v8.1.11",
+      "cpe": "cpe:2.3:a:symfony\\/filesystem:symfony\\/filesystem:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/filesystem@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1595,10 +1595,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/finder@v8.1.11?package-id=a5b1f359ee6aaeb6",
+      "bom-ref": "pkg:composer/symfony/finder@v8.2.0?package-id=f9aea83135fa27dc",
       "type": "library",
       "name": "symfony/finder",
-      "version": "v8.1.11",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -1606,8 +1606,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/finder:symfony\\/finder:v8.1.11:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/finder@v8.1.11",
+      "cpe": "cpe:2.3:a:symfony\\/finder:symfony\\/finder:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/finder@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1632,10 +1632,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/http-client@v8.1.11?package-id=077ecbadc5946f1f",
+      "bom-ref": "pkg:composer/symfony/http-client@v8.1.12?package-id=70dc7ca4d9a9b4de",
       "type": "library",
       "name": "symfony/http-client",
-      "version": "v8.1.11",
+      "version": "v8.1.12",
       "licenses": [
         {
           "license": {
@@ -1643,8 +1643,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/http-client:symfony\\/http-client:v8.1.11:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/http-client@v8.1.11",
+      "cpe": "cpe:2.3:a:symfony\\/http-client:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/http-client@v8.1.12",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1664,23 +1664,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http-client:symfony\\/http_client:v8.1.11:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http-client:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http-client:v8.1.11:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http_client:v8.1.11:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-client:v8.1.11:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_client:v8.1.11:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2307,10 +2307,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/process@v8.1.10?package-id=077cb7ed7bf78031",
+      "bom-ref": "pkg:composer/symfony/process@v8.2.0?package-id=1440a2800e040a93",
       "type": "library",
       "name": "symfony/process",
-      "version": "v8.1.10",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -2318,8 +2318,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/process:symfony\\/process:v8.1.10:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/process@v8.1.10",
+      "cpe": "cpe:2.3:a:symfony\\/process:symfony\\/process:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/process@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2401,10 +2401,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/string@v8.1.10?package-id=318d29ad61707c54",
+      "bom-ref": "pkg:composer/symfony/string@v8.2.0?package-id=0a7f33260f6d8797",
       "type": "library",
       "name": "symfony/string",
-      "version": "v8.1.10",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -2412,8 +2412,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/string:symfony\\/string:v8.1.10:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/string@v8.1.10",
+      "cpe": "cpe:2.3:a:symfony\\/string:symfony\\/string:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/string@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -2440,7 +2440,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/infrastructure-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/infrastructure-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2455,7 +2455,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/infrastructure-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/infrastructure-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2470,7 +2470,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/infrastructure-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/infrastructure-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2485,22 +2485,22 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/infrastructure-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/infrastructure-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "e41a547ea82fe0e517ec0e80a78c6ab0b2a7592b"
+          "content": "59a87306ba54d96bbb7faf58b5014c61761a9686"
         },
         {
           "alg": "SHA-256",
-          "content": "ca80ffe178d9c4093930d1ddfe7445bc1027961a29a558ceb5c87df998c4ec9b"
+          "content": "c7df9698c55764f13b82a0faa7d1ecb3345bf8e5d0d43b747d8ae15a376ce42c"
         }
       ]
     },
     {
       "bom-ref": "cbbb57827f0f16c5",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/infrastructure-default/.github/workflows/sync.yml",
+      "name": "/tmp/tmp.koWg1RWxOU/infrastructure-default/.github/workflows/sync.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2515,15 +2515,15 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.SAcVszApff/infrastructure-default/composer.lock",
+      "name": "/tmp/tmp.koWg1RWxOU/infrastructure-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "48ffdfac8f34fa8fc261cf4016e08476fa7bbfd7"
+          "content": "eddc1fe8d9020f883fb8dfa41efb9a20a4f0f30c"
         },
         {
           "alg": "SHA-256",
-          "content": "55425a953ed7ac76a4eb76993ea2b21fca4173cca1885ed7370a3b3e78310c46"
+          "content": "e565ee0696cbafa66b00cf2e0127f33ce8a7f6f298c320843820eaa222210939"
         }
       ]
     }
