@@ -1,6 +1,6 @@
 # Vulnerability Report
 
-_Last updated: 2026-11-29 11:16 UTC_
+_Last updated: 2026-11-30 12:41 UTC_
 
 Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by Grype and Trivy. Only vulnerabilities with an upstream fix available are included. Per-repo JSON with the full finding detail is in [`vulns/`](vulns/).
 
@@ -12,7 +12,7 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `directory-data` | — | — | — | — | — | — |
 | `docker-images` | — | — | — | — | — | — |
 | `icons` | — | — | — | — | — | — |
-| `infrastructure` | — | — | — | — | — | 4 |
+| `infrastructure` | — | — | — | — | — | — |
 | `maho` | — | — | — | — | — | — |
 | `maho-composer-patches` | — | — | — | — | — | — |
 | `maho-composer-plugin` | — | — | — | — | — | 2 |
@@ -32,9 +32,9 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `module-taler` | — | — | — | — | — | — |
 | `module-template` | — | — | — | — | — | — |
 | `phpstorm` | — | — | — | — | — | — |
-| `vscode` | — | — | 2 | — | — | — |
+| `vscode` | — | — | — | — | — | — |
 | `zed` | — | — | — | — | — | — |
-| **Total** | — | — | **2** | — | — | **6** |
+| **Total** | — | — | — | — | — | **2** |
 
 ## Critical findings
 
