@@ -1,6 +1,6 @@
 # Vulnerability Report
 
-_Last updated: 2026-11-30 12:41 UTC_
+_Last updated: 2026-12-01 20:11 UTC_
 
 Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by Grype and Trivy. Only vulnerabilities with an upstream fix available are included. Per-repo JSON with the full finding detail is in [`vulns/`](vulns/).
 
@@ -15,7 +15,7 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `infrastructure` | — | — | — | — | — | — |
 | `maho` | — | — | — | — | — | — |
 | `maho-composer-patches` | — | — | — | — | — | — |
-| `maho-composer-plugin` | — | — | — | — | — | 2 |
+| `maho-composer-plugin` | — | — | — | — | — | — |
 | `maho-l10n` | — | — | — | — | — | — |
 | `maho-phpstan-plugin` | — | — | — | — | — | — |
 | `maho-sample-data` | — | — | — | — | — | — |
@@ -34,7 +34,7 @@ Generated from the HEAD-of-default-branch SBOM of each tracked repo, scanned by 
 | `phpstorm` | — | — | — | — | — | — |
 | `vscode` | — | — | — | — | — | — |
 | `zed` | — | — | — | — | — | — |
-| **Total** | — | — | — | — | — | **2** |
+| **Total** | — | — | — | — | — | — |
 
 ## Critical findings
 
