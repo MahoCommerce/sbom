@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:c5b2c277-5849-4d02-9716-80330039ca72",
+  "serialNumber": "urn:uuid:af316a0f-8106-4c3a-a358-d27d2a058dbc",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-30T12:37:50Z",
+    "timestamp": "2026-12-01T20:07:28Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "2d9b829157a512a0",
+      "bom-ref": "e63ea5d6f6b5b472",
       "type": "file",
       "name": "maho-composer-plugin",
       "version": "main",
@@ -533,10 +533,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/routing@v8.1.11?package-id=a30ebe02821f377f",
+      "bom-ref": "pkg:composer/symfony/routing@v8.2.0?package-id=4d47756ade328513",
       "type": "library",
       "name": "symfony/routing",
-      "version": "v8.1.11",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -544,8 +544,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/routing:symfony\\/routing:v8.1.11:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/routing@v8.1.11",
+      "cpe": "cpe:2.3:a:symfony\\/routing:symfony\\/routing:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/routing@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -634,7 +634,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -649,7 +649,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -664,7 +664,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -679,7 +679,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -694,7 +694,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -709,7 +709,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -724,15 +724,15 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/maho-composer-plugin-default/composer.lock",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/maho-composer-plugin-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "4cf52b7ace9441e1bde3f77c397e187eb1065d32"
+          "content": "07b56ac251f81655e18ed3df5c31507746794835"
         },
         {
           "alg": "SHA-256",
-          "content": "7c9debbfa3b828992671799faf6925df870dbd03ad886df81959532ca10a4fba"
+          "content": "ce7644e452f354caaa7058eac5df238739b26801dcda9825422d91abdaeb88fd"
         }
       ]
     }

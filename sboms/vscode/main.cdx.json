@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:bed7b271-9043-4e77-9439-44e909b90ddc",
+  "serialNumber": "urn:uuid:5017e85c-5912-40ec-9ce2-b300e8785bb6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-11-30T12:38:46Z",
+    "timestamp": "2026-12-01T20:08:19Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "77f4d742b8b2bbde",
+      "bom-ref": "04c6f475fa534930",
       "type": "file",
       "name": "vscode",
       "version": "main",
@@ -835,7 +835,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/vscode-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -850,7 +850,7 @@
     {
       "bom-ref": "7561d461b00ff11d",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/.github/workflows/ci.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/vscode-default/.github/workflows/ci.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -865,7 +865,7 @@
     {
       "bom-ref": "cc210d8a1a5f5704",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/.github/workflows/release.yml",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/vscode-default/.github/workflows/release.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -880,7 +880,7 @@
     {
       "bom-ref": "fd71c2238fc07657",
       "type": "file",
-      "name": "/tmp/tmp.koWg1RWxOU/vscode-default/package-lock.json",
+      "name": "/tmp/tmp.ljQ4Zvvdyf/vscode-default/package-lock.json",
       "hashes": [
         {
           "alg": "SHA-1",
