@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:24ddf878-c679-4cc7-a3b2-95173d5efecd",
+  "serialNumber": "urn:uuid:8a18da30-0a80-4537-8c25-58e533d1d9e1",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-03T01:17:01Z",
+    "timestamp": "2026-12-04T03:43:01Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "bc8de97fb5c77e46",
+      "bom-ref": "63a714460e5f3a86",
       "type": "file",
       "name": "infrastructure",
       "version": "main",
@@ -2440,7 +2440,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.gQQsUtmXl1/infrastructure-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.SXQziBcPsl/infrastructure-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2455,7 +2455,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.gQQsUtmXl1/infrastructure-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.SXQziBcPsl/infrastructure-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2470,7 +2470,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.gQQsUtmXl1/infrastructure-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.SXQziBcPsl/infrastructure-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2485,7 +2485,7 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.gQQsUtmXl1/infrastructure-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.SXQziBcPsl/infrastructure-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2500,7 +2500,7 @@
     {
       "bom-ref": "cbbb57827f0f16c5",
       "type": "file",
-      "name": "/tmp/tmp.gQQsUtmXl1/infrastructure-default/.github/workflows/sync.yml",
+      "name": "/tmp/tmp.SXQziBcPsl/infrastructure-default/.github/workflows/sync.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2515,7 +2515,7 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.gQQsUtmXl1/infrastructure-default/composer.lock",
+      "name": "/tmp/tmp.SXQziBcPsl/infrastructure-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
