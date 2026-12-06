@@ -1,8 +1,21 @@
 {
   "summary": {
-    "Low": 1
+    "Low": 2
   },
   "findings": [
+    {
+      "cve": "CVE-2026-141514",
+      "package": "minimatch",
+      "version": "11.0.9",
+      "purl": "pkg:npm/minimatch@11.0.9",
+      "severity": "Low",
+      "fixed_in": [
+        "11.0.10"
+      ],
+      "sources": [
+        "trivy"
+      ]
+    },
     {
       "cve": "GHSA-3924-r96c-gp9w",
       "package": "minimatch",
