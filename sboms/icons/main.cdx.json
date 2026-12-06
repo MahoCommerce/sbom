@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:ea6a347d-429b-42a6-8da5-bbabd595f5e7",
+  "serialNumber": "urn:uuid:bb0be576-ee66-48e4-b1dc-c09dae865878",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-05T11:19:37Z",
+    "timestamp": "2026-12-06T11:08:48Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "3cd9155d281660a6",
+      "bom-ref": "e5092cd7d39a9f3c",
       "type": "file",
       "name": "icons",
       "version": "main",
@@ -184,7 +184,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.fAnqu6AbSM/icons-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.NPRd9TMvWM/icons-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -199,7 +199,7 @@
     {
       "bom-ref": "33e7109e7b1ded1d",
       "type": "file",
-      "name": "/tmp/tmp.fAnqu6AbSM/icons-default/.github/workflows/sync-upstream.yml",
+      "name": "/tmp/tmp.NPRd9TMvWM/icons-default/.github/workflows/sync-upstream.yml",
       "hashes": [
         {
           "alg": "SHA-1",
