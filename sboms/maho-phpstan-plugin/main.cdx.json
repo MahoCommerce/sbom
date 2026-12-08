@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:3a31e9f7-2473-4399-8a92-4a2470bc601e",
+  "serialNumber": "urn:uuid:7ca8f5a9-3403-470e-8f65-450846a12291",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-07T12:22:02Z",
+    "timestamp": "2026-12-08T13:48:10Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "6b3da2fcfa344eea",
+      "bom-ref": "38cb844f12904f5e",
       "type": "file",
       "name": "maho-phpstan-plugin",
       "version": "main",
@@ -130,10 +130,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/phpstan/phpstan@2.3.7?package-id=6c8aa921f0c1b480",
+      "bom-ref": "pkg:composer/phpstan/phpstan@2.4.0?package-id=a6304fea6528e830",
       "type": "library",
       "name": "phpstan/phpstan",
-      "version": "2.3.7",
+      "version": "2.4.0",
       "licenses": [
         {
           "license": {
@@ -141,8 +141,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:phpstan\\/phpstan:phpstan\\/phpstan:2.3.7:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/phpstan/phpstan@2.3.7",
+      "cpe": "cpe:2.3:a:phpstan\\/phpstan:phpstan\\/phpstan:2.4.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/phpstan/phpstan@2.4.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -261,7 +261,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/maho-phpstan-plugin-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/maho-phpstan-plugin-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -276,7 +276,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/maho-phpstan-plugin-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/maho-phpstan-plugin-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -291,7 +291,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/maho-phpstan-plugin-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/maho-phpstan-plugin-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -306,15 +306,15 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/maho-phpstan-plugin-default/composer.lock",
+      "name": "/tmp/tmp.gpO3JFJvpc/maho-phpstan-plugin-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "d8fcbdb52508154db9d646dfc3061b637a3df981"
+          "content": "d52f8ae2027063c391485056283e7e1d749caf8c"
         },
         {
           "alg": "SHA-256",
-          "content": "8e05016fd01861a57fc7306643410a7460d812b5975dc96334d4f261103e8c6b"
+          "content": "9743dd70c8b19d6970f70761f9f6dd323fcc13b6398300574fabdaf44ddd8def"
         }
       ]
     }

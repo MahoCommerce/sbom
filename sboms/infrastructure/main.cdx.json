@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:007009e0-2bae-4d4e-bd12-b17372a0a8b0",
+  "serialNumber": "urn:uuid:5b123adb-ad0a-4c8c-9b2b-3da18dd9bc12",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-07T12:21:39Z",
+    "timestamp": "2026-12-08T13:47:49Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "98045fc25257a7e1",
+      "bom-ref": "ef044b53f4ef00b5",
       "type": "file",
       "name": "infrastructure",
       "version": "main",
@@ -1632,10 +1632,10 @@
       ]
     },
     {
-      "bom-ref": "pkg:composer/symfony/http-client@v8.1.12?package-id=70dc7ca4d9a9b4de",
+      "bom-ref": "pkg:composer/symfony/http-client@v8.2.0?package-id=f8c265457904cb9b",
       "type": "library",
       "name": "symfony/http-client",
-      "version": "v8.1.12",
+      "version": "v8.2.0",
       "licenses": [
         {
           "license": {
@@ -1643,8 +1643,8 @@
           }
         }
       ],
-      "cpe": "cpe:2.3:a:symfony\\/http-client:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*",
-      "purl": "pkg:composer/symfony/http-client@v8.1.12",
+      "cpe": "cpe:2.3:a:symfony\\/http-client:symfony\\/http-client:v8.2.0:*:*:*:*:*:*:*",
+      "purl": "pkg:composer/symfony/http-client@v8.2.0",
       "properties": [
         {
           "name": "syft:package:foundBy",
@@ -1664,23 +1664,23 @@
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http-client:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http-client:symfony\\/http_client:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http-client:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http_client:symfony\\/http_client:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http-client:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:cpe23",
-          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_client:v8.1.12:*:*:*:*:*:*:*"
+          "value": "cpe:2.3:a:symfony\\/http:symfony\\/http_client:v8.2.0:*:*:*:*:*:*:*"
         },
         {
           "name": "syft:location:0:path",
@@ -2440,7 +2440,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/infrastructure-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/infrastructure-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2455,7 +2455,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/infrastructure-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/infrastructure-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2470,7 +2470,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/infrastructure-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/infrastructure-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2485,7 +2485,7 @@
     {
       "bom-ref": "0460b1143f7fe2c1",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/infrastructure-default/.github/workflows/release-build.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/infrastructure-default/.github/workflows/release-build.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2500,7 +2500,7 @@
     {
       "bom-ref": "cbbb57827f0f16c5",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/infrastructure-default/.github/workflows/sync.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/infrastructure-default/.github/workflows/sync.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -2515,15 +2515,15 @@
     {
       "bom-ref": "c8bb62e6bded633e",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/infrastructure-default/composer.lock",
+      "name": "/tmp/tmp.gpO3JFJvpc/infrastructure-default/composer.lock",
       "hashes": [
         {
           "alg": "SHA-1",
-          "content": "eddc1fe8d9020f883fb8dfa41efb9a20a4f0f30c"
+          "content": "85c9774898bd6dcaf34a6735c1f086cd99055e1b"
         },
         {
           "alg": "SHA-256",
-          "content": "e565ee0696cbafa66b00cf2e0127f33ce8a7f6f298c320843820eaa222210939"
+          "content": "8ec3900eaa7f7280a38f4bac753c053113a761cc3143eca37135b7e1cf96a662"
         }
       ]
     }

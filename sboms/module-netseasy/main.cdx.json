@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:101c63ac-674b-45cd-a3d3-bdbea23b0bf6",
+  "serialNumber": "urn:uuid:a3d4bdd1-38ed-4530-a564-a3337fb5d1b6",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-07T12:22:31Z",
+    "timestamp": "2026-12-08T13:48:43Z",
     "tools": {
       "components": [
         {
@@ -17,7 +17,7 @@
       ]
     },
     "component": {
-      "bom-ref": "63317391bde8ad27",
+      "bom-ref": "871d7dea46a7aa33",
       "type": "file",
       "name": "module-netseasy",
       "version": "main",
@@ -398,7 +398,7 @@
     {
       "bom-ref": "2711cd66e9444a3c",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/ai-assisted-note.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/ai-assisted-note.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -413,7 +413,7 @@
     {
       "bom-ref": "d422de945bf18b46",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/composer.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/composer.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -428,7 +428,7 @@
     {
       "bom-ref": "ca67cce3ff943159",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/line-endings.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/line-endings.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -443,7 +443,7 @@
     {
       "bom-ref": "5ebde7ddc8076c2b",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/lint.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/lint.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -458,7 +458,7 @@
     {
       "bom-ref": "f23abd314990253e",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/phpstan.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/phpstan.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -473,7 +473,7 @@
     {
       "bom-ref": "5c470c2c7e53f689",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/syntax-php.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/syntax-php.yml",
       "hashes": [
         {
           "alg": "SHA-1",
@@ -488,7 +488,7 @@
     {
       "bom-ref": "5681d4ed4a932be8",
       "type": "file",
-      "name": "/tmp/tmp.yq3odWiukX/module-netseasy-default/.github/workflows/syntax-xml.yml",
+      "name": "/tmp/tmp.gpO3JFJvpc/module-netseasy-default/.github/workflows/syntax-xml.yml",
       "hashes": [
         {
           "alg": "SHA-1",
